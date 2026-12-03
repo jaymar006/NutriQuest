@@ -234,8 +234,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 11.8386, y: 0.000041962}
-  m_SizeDelta: {x: 893.7982, y: 1920}
+  m_AnchoredPosition: {x: 11.8386, y: -1287.7983}
+  m_SizeDelta: {x: 893.7982, y: 4495.5967}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &106202686
 MonoBehaviour:
@@ -320,13 +320,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CreditsManager
   creditsContent: {fileID: 870346742}
   viewport: {fileID: 106202685}
-  scrollSpeed: 60
+  scrollSpeed: 108
   extraTailDistance: 100
   nextSceneName: TitleScreen
   useLoadingScreenOnExit: 0
   skipButtonRoot: {fileID: 0}
   skipButton: {fileID: 0}
-  creditsAudioSource: {fileID: 0}
+  creditsAudioSource: {fileID: 1290242262}
 --- !u!4 &149553349
 Transform:
   m_ObjectHideFlags: 0
@@ -377,7 +377,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 200, y: 50}
+  m_SizeDelta: {x: 200, y: 870}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &198911768
 MonoBehaviour:
@@ -399,78 +399,29 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'NUTRI QUEST
-
-    An Android Learning Game on Healthy Eating Habits Promotion
-    for Grade School Pupils
-
-
-    DEVELOPED BY
-
-    Khen Aringo
-
-
-    GAME DESIGN
-    & PROGRAMMING
-
-    Khen Aringo - Lead Programmer
-
-    Khen Aringo - Game Desginer
-
-
-    ART
-    & UI DESIGN
-
-    Khen Aringo
-
-
-    MUSIC & SOUND EFFECTS
-
-    Music/SFX creators
-    or asset sources
-
-
-    EDUCATIONAL CONTENT
-
-    Based on relevant DepEd learning
-    materials
-
-
-    SPECIAL THANKS
-
-    Thesis Adviser
-
-    Panel Members
-
-    Teachers
-
-    Test
-    Participants
-
-    Friends & Family
-
-
-    TOOLS & TECHNOLOGIES
-
-    Unity
-
-    C#
-
-    Unity
-    Localization
-
-    Clip Studio Paint
-
-    Audacity
-
-    Claude AI
-
-
-    THANK
-    YOU FOR PLAYING!'
+  m_text: "HYRALIKA NUTRI ODYSSEY\r\n\r\n-DEVELOPED BY-\r\nKhen Aringo\r\n\r\n-GAME
+    DESIGN & PROGRAMMING-\r\nKhen Aringo - Lead Programmer\r\nKhen Aringo - Game
+    Desginer\r\n\r\n-ART & UI DESIGN-\r\nKhen Aringo - UI Designer\r\n\r\n-PixelArts-\r\nGhostpixells
+    - https://itch.io/profile/ghostpixxells\r\nCazwolf - https://cazwolf.itch.io/\r\nalexkovacsart
+    - https://itch.io/profile/alexkovacsart\r\nKhen Aringo\r\n\r\n-MUSIC -\r\nGeoff
+    Harvey\r\n Calm Heavenly Raindrops\r\n Castle in the Mist Magical Orchestra\r\n
+    Fairy Toes\r\n Final Reckoning\r\n Fluffy Land\r\n Just Snooping Around\r\n In
+    the Land of Make Believe\r\n The Tree of Life\r\n My Tiny Garden\r\n Magical
+    Story Time\r\n Snow is Coming\r\n Magic You Can Believe in\r\n Shenanigans\r\n
+    Side Walk Hustle\r\n OddBods\r\n \r\nRubyZepyhr - Fantasy RPG Exploration\r\n\r\nAlex
+    Morgan - Fantasy Adventure Quest\r\n\r\nMassXAudio - Motion Amp Light\r\n\r\nKazoom
+    - Paper Lanterns\r\n\r\n-EDUCATIONAL CONTENT-\r\nDepEd learning materials\r\n\r\n-SPECIAL
+    THANKS TO-\n\r\nDr. Joe Marlou A. Opella - Thesis Adviser\r\nNestor F. Bueno
+    - Technical Critic\nRobilene S. Mauri - Nutrionist\r\n\r\n-Panel Members-\r\nAlonel
+    A. Hugo\r\nIan Gabriel E. Marmeto\r\nFrancis C. Callos\r\nJackelyn R. Murallon\r\n\r\n-Bugtester,
+    Early Design and Playtester-\r\nYumeko Colete\r\nJaymar Mar Martin\r\nKelvin
+    Clark Memije\r\nJhon Deanver Macaraig\r\nKenneth Cubian\r\nJade Breis\r\nCion\r\nArisu\r\n\r\nTest
+    Participants\r\nFriends & Family\r\n\r\nTOOLS & TECHNOLOGIES\r\nUnity\r\nC#\r\nClip
+    Studio Paint\r\nAudacity\r\nClaude AI\n\n\n\n\n\n\n\n\n\nAND YOU\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\r\n\r\nTHANK
+    YOU FOR PLAYING!"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b76c72b16f27afc4aa8557cf20fd04b6, type: 2}
+  m_sharedMaterial: {fileID: -6078078171837885563, guid: b76c72b16f27afc4aa8557cf20fd04b6, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -494,8 +445,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 63.59
-  m_fontSizeBase: 63.59
+  m_fontSize: 54
+  m_fontSizeBase: 54
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -506,7 +457,7 @@ MonoBehaviour:
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_wordSpacing: 0
-  m_lineSpacing: 0
+  m_lineSpacing: 1.6
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
@@ -638,6 +589,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 944066554}
+  - {fileID: 1290242261}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &756088309
@@ -719,7 +671,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.000030517578, y: -1623}
+  m_AnchoredPosition: {x: 0.000030517578, y: -715}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &870346743
@@ -865,6 +817,135 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!1 &1290242260
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1290242261}
+  - component: {fileID: 1290242262}
+  m_Layer: 0
+  m_Name: Audio Source
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1290242261
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1290242260}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 756088308}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &1290242262
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1290242260}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: b4d8f8331fb921c4384e97924f63cd52, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1786000950
 GameObject:
   m_ObjectHideFlags: 0
