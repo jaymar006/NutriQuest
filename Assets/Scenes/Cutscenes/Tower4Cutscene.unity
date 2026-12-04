@@ -1862,7 +1862,12 @@ MonoBehaviour:
     hideDialoguePanel: 0
     openNameInputAfterThisLine: 0
   autoStartOnAwake: 1
-  autoAdvanceToCutsceneOnEnd: 1
+  minTimeBetweenTaps: 0.15
+  minFullTextDisplayTime: 0.3
+  autoAdvanceOnEnd: 1
+  onFinishLoadSceneAsset: {fileID: 102900000, guid: f3056babfaff94f44be9d7367ac5bc28, type: 3}
+  onFinishLoadScene: Credits
+  onFinishUseLoadingScreen: 0
   dialogueSceneID: 
 --- !u!224 &997854512469007351
 RectTransform:
